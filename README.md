@@ -17,10 +17,10 @@ Tested on PC 1.1.0.0
 On Windows with Zig 0.13.0:
 
 ```powershell
-zig cc -target x86-windows-gnu -shared -Os -s -Wall -Wextra -Werror beacons.c -lbcrypt -o NFSTRBeacons.dll
+zig cc -target x86-windows-gnu -shared -Os -s -Wall -Wextra -Werror Scripts/beacons.c -lbcrypt -o NFSTRBeacons.dll
 Rename-Item NFSTRBeacons.dll NFSTRBeacons.asi
 ```
 
-`flares.h` contains the compiled replacement shaders. If you change `flare.hlsl`, run `python shaders.py` with Python 3 on Windows before building.
+`Scripts/flares.h` contains the compiled replacement shaders. If you change `Scripts/flare.hlsl`, run `python Scripts/shaders.py` with Python 3 on Windows before building.
 
 Credits to ThirteenAG for Ultimate ASI Loader. Development and testing assisted by OpenCode. 
