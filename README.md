@@ -1,6 +1,6 @@
 # NFSTR Beacon Fix
 
-In some night and dawn races in Need for Speed: The Run, police lights only flash white. This fix brings back the red and blue flashes without changing the white strobes or the light on the road.
+This small ASI plugin fixes issues with blue and red beacons in certain locations and at specific times of day. For some reason, they were tied to the level lighting, which could end up overriding them. As a result, they become completely white.
 
 ## Install
 
@@ -10,7 +10,7 @@ In some night and dawn races in Need for Speed: The Run, police lights only flas
 
 To uninstall, remove `Scripts\NFSTRBeacons.asi`.
 
-Tested on PC 1.1.0.0 (Direct3D 11). The EA App executable hasn't been tested. Works without Quick Race.
+Tested on PC 1.1.0.0
 
 ## Build
 
