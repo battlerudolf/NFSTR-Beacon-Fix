@@ -27,4 +27,4 @@ Rename-Item NFSTRBeacons.dll NFSTRBeacons.asi
 
 `Scripts/flares.h` contains the compiled replacement shaders. If you change `Scripts/flare.hlsl`, run `python Scripts/shaders.py` with Python 3 on Windows before building.
 
-Credits to ThirteenAG for Ultimate ASI Loader. Development and testing assisted by OpenCode. 
+Credits to ThirteenAG for Ultimate ASI Loader. Development and testing assisted by GPT-6.3 Astra. 
