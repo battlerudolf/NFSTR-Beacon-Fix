@@ -53,8 +53,6 @@ static HRESULT STDMETHODCALLTYPE createPS(ID3D11Device *device,const void *bytes
 static BOOL validBuild(void){
     HMODULE exe=GetModuleHandleW(NULL);
     if(exe!=(HMODULE)0x400000 || exe!=GetModuleHandleW(L"Need For Speed The Run.exe"))return FALSE;
-    const IMAGE_NT_HEADERS *nt=(void *)((BYTE *)exe+((IMAGE_DOS_HEADER *)exe)->e_lfanew);
-    if(nt->OptionalHeader.SizeOfImage!=0x32fe000)return FALSE;
     return !memcmp((void *)0x7100e0,"\x8b\x0d\xc4\x00\x88\x02\x85\xc9\x74\x49\x53\x56\x57\xe8\xce\xf4",16)
         && !memcmp((void *)0x71f5c0,"\x8b\x81\xd4\x00\x00\x00\xc3",7)
         && !memcmp((void *)0x710115,"\x8b\x07\x8b\x40\x3c\x56\x6a\x00\x51\x52\x57\xff\xd0\x68\x40\x93",16);
