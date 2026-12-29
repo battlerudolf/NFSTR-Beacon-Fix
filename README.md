@@ -12,10 +12,6 @@ To uninstall, remove `Scripts\NFSTRBeacons.asi`.
 
 Tested on PC 1.1.0.0 (Direct3D 11). If you're updating from an earlier release, replace only `Scripts\NFSTRBeacons.asi` with the game closed.
 
-## What's new in 1.1
-
-The fix now works with additional PC executables that the previous release rejected because their image size differed. It still checks the renderer code and matches the red and blue shaders before replacing them.
-
 ## Build
 
 On Windows with Zig 0.13.0:
